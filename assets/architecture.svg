@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" fill="none">
+  <defs>
+    <linearGradient id="boxGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f254f"/>
+      <stop offset="100%" stop-color="#091633"/>
+    </linearGradient>
+    <linearGradient id="accentBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="260" rx="18" fill="#061026" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Step 1 -->
+  <rect x="24" y="68" width="150" height="124" rx="14" fill="url(#boxGrad)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="99" y="102" text-anchor="middle" fill="#7dd3fc" font-family="sans-serif" font-size="13" font-weight="700">1. Input Layer</text>
+  <text x="99" y="128" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">Raw Text / Article</text>
+  <text x="99" y="146" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">PDF &amp; TXT Upload</text>
+  <text x="99" y="164" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">Validation &amp; Cleaning</text>
+
+  <line x1="174" y1="130" x2="206" y2="130" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="210" y="68" width="155" height="124" rx="14" fill="url(#boxGrad)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="287" y="102" text-anchor="middle" fill="#7dd3fc" font-family="sans-serif" font-size="13" font-weight="700">2. Preprocessing</text>
+  <text x="287" y="128" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">NLTK Sentence Split</text>
+  <text x="287" y="146" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">Token Budget Check</text>
+  <text x="287" y="164" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">Overlapping Chunks</text>
+
+  <line x1="365" y1="130" x2="397" y2="130" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="401" y="54" width="170" height="152" rx="14" fill="url(#accentBox)" stroke="#7dd3fc" stroke-opacity="0.65" stroke-width="1.8"/>
+  <text x="486" y="88" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">3. Deep Learning</text>
+  <text x="486" y="110" text-anchor="middle" fill="#e0f2fe" font-family="sans-serif" font-size="11.5" font-weight="600">DistilBART-CNN-12-6</text>
+  <text x="486" y="132" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-size="11">Seq2Seq Transformer</text>
+  <text x="486" y="150" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-size="11">Beam Search (k=4)</text>
+  <text x="486" y="168" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-size="11">Map-Reduce Combine</text>
+  <text x="486" y="188" text-anchor="middle" fill="#e0f2fe" font-family="sans-serif" font-size="10">Cached via Streamlit</text>
+
+  <line x1="571" y1="130" x2="603" y2="130" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="607" y="68" width="142" height="124" rx="14" fill="url(#boxGrad)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="678" y="102" text-anchor="middle" fill="#7dd3fc" font-family="sans-serif" font-size="13" font-weight="700">4. Analytics</text>
+  <text x="678" y="128" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">Word Count Stats</text>
+  <text x="678" y="146" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">Compression %</text>
+  <text x="678" y="164" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">Chunk Telemetry</text>
+
+  <line x1="749" y1="130" x2="778" y2="130" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <rect x="782" y="68" width="114" height="124" rx="14" fill="url(#boxGrad)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="839" y="102" text-anchor="middle" fill="#7dd3fc" font-family="sans-serif" font-size="13" font-weight="700">5. Output</text>
+  <text x="839" y="128" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">Side-by-Side</text>
+  <text x="839" y="146" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">Comparison</text>
+  <text x="839" y="164" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">.TXT Export</text>
+</svg>
